@@ -10,7 +10,7 @@ header:
 
 一个界面简洁的 Windows 键盘连点器：单键连点、组合键、多步循环序列，在游戏和其他程序里同样生效。
 
-[GitHub 源码](https://github.com/liliyawanttosleep/KeyTapper){: .btn .btn--primary} [下载源码 ZIP](https://github.com/liliyawanttosleep/KeyTapper/archive/refs/heads/main.zip){: .btn .btn--info}
+[⬇ 下载 Windows (exe)](https://github.com/liliyawanttosleep/KeyTapper/releases/latest){: .btn .btn--primary} [GitHub 源码](https://github.com/liliyawanttosleep/KeyTapper){: .btn .btn--info}
 
 **主要功能**
 

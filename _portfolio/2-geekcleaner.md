@@ -10,7 +10,7 @@ header:
 
 仿 Geek Uninstaller 的 Windows 卸载与磁盘清理工具：列出所有已安装程序，连同注册表项和残留文件一起彻底卸载，按优先级给出垃圾清理建议，并分析磁盘占用。单个 `.exe`，无需安装。
 
-[GitHub 源码](https://github.com/liliyawanttosleep/GeekCleaner){: .btn .btn--primary} [下载源码 ZIP](https://github.com/liliyawanttosleep/GeekCleaner/archive/refs/heads/main.zip){: .btn .btn--info}
+[⬇ 下载 Windows (exe)](https://github.com/liliyawanttosleep/GeekCleaner/releases/latest){: .btn .btn--primary} [GitHub 源码](https://github.com/liliyawanttosleep/GeekCleaner){: .btn .btn--info}
 
 **主要功能**
 
