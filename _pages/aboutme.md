@@ -28,3 +28,13 @@ My research primarily focuses on **Deep Learning** and **Reinforcement Learning*
 ## 💼 Experience
 * **LLM Algorithm Intern**, Shenzhen Huahan Weiye Tech Co. Ltd
 * **Research Assistant**, University of Chicago
+
+## 🛠️ Open-Source Projects
+**[Rillfetch 溪取](/portfolio/6-rillfetch/)**: a free download manager for Windows and Android, for files, web video and torrents. Pair your phone and PC once, and they share one list of downloads and fetch each other's files.
+免费开源的下载管理器，手机和电脑共用一份下载清单，文件互相取。
+
+[⬇ Windows (zip)](https://github.com/liliyawanttosleep/Rillfetch/releases/download/v0.5.1/Rillfetch-0.5.1-win-x64.zip){: .btn .btn--primary} [⬇ Android (apk)](https://github.com/liliyawanttosleep/Rillfetch/releases/download/v0.5.1/Rillfetch-0.5.1.apk){: .btn .btn--primary} [Source code](https://github.com/liliyawanttosleep/Rillfetch){: .btn .btn--info}
+
+[![Rillfetch](https://raw.githubusercontent.com/liliyawanttosleep/Rillfetch/main/docs/images/main-en.png)](/portfolio/6-rillfetch/)
+
+More tools with source code and downloads: [all projects](/portfolio/).
